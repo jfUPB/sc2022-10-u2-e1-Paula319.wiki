@@ -6,8 +6,8 @@
 
     En esta comparación, se pregunta si **_arrIn1[i]_** es igual a **_arrIn2[j]_**, así se podrá saber si son comunes o no. 
 
-     → Si son **comunes**, se realiza un ciclo en el que se comprueba si el elemento común no se repite en **_arrOut_**. Si no está repetido, el tamaño de 
-         **_arrOut_** se aumenta y se agrega el elemento común a este. 
+     → Si son **comunes**, se realiza un ciclo en el que se comprueba si el elemento común no se repite en **_arrOut_**. Si no está repetido, el tamaño 
+       de **_arrOut_** se aumenta y se agrega el elemento común a este. 
 
      → Si **no son comunes** no sucede nada y el ciclo continua.
 
