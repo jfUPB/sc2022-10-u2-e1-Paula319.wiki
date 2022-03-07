@@ -1,0 +1,3 @@
+**Sustentación**
+
+**1)** Para el **_void getArray_**, lo primero que se hace es pedir el tamaño de **_parr_** por medio de la terminal y este se asigna en la parte de **_parr->size_**. Luego, se acomoda el tamaño correspondiente de memoria de **_parr_** previamente pedido en el heap. Esto entrara entonces en un ciclo  que va a recorrer el espacio de memoria de **_parr_** y pedira en la terminal tras cada cambio del ciclo, el valor del elemento que se va a ingresar y este se guardará en el espacio de la memoria que le corresponda.
